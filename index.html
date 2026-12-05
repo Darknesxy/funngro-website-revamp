@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Funngro for Teens | Earn, Learn & Work with Real Companies</title>
+  <meta name="description" content="Funngro helps teenagers aged 14–19 earn their first income by working on real company projects in design, social media, coding, and content writing." />
+  <meta name="keywords" content="Funngro, Teenlancer, earn money as a teen, teen freelancing India, Shark Tank India Funngro, student part time work" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Funngro for Teens | Smart Teenlancers" />
+  <meta property="og:description" content="Work on real startup projects, build your portfolio early, and get paid directly." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo"><span class="logo-dot"></span>Funngro</a>
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="active">For Teens</a></li>
+          <li><a href="company.html">For Companies</a></li>
+          <li><a href="#projects">Live Projects</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a href="company.html" class="btn btn-ghost">Hire Teens</a>
+        <a href="#download" class="btn btn-primary" data-toast="Opening Funngro App download...">Download App</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="pill">As Seen on Shark Tank India</span>
+          <h1>Turn Your Free Time Into <span>Real Income</span> &amp; Skills.</h1>
+          <p class="hero-sub">
+            Join 40L+ Indian teenagers working with real brands on social media, graphic design, video editing, and web development—all before turning 20.
+          </p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary" data-toast="Funngro Teen App link ready!">Start Earning Now</a>
+            <a href="company.html" class="btn btn-ghost">I Represent a Company</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-img-wrap">
+            <img src="assets/images/teen-hero.jpg" alt="Indian Teenlancer working on real startup projects on a laptop" loading="eager" />
+            <div class="floating-badge">
+              <div>
+                <strong>2-Page Website Revamp</strong>
+                <small>EdTech Startup &bull; 3 Days</small>
+              </div>
+              <span class="pay-tag">&#8377;4,000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip reveal" aria-label="Platform Statistics">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <h3>40L+</h3>
+          <p>Registered Teenlancers</p>
+        </div>
+        <div class="trust-item">
+          <h3>4,000+</h3>
+          <p>Partner Companies</p>
+        </div>
+        <div class="trust-item">
+          <h3>12+</h3>
+          <p>Skill Categories</p>
+        </div>
+        <div class="trust-item">
+          <h3>100%</h3>
+          <p>Verified &amp; Safe Payouts</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2>Pick Projects That Match Your Talent</h2>
+          <p>No prior degree needed. Show what you can build, deliver quality work, and get paid directly.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Project Categories">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="tech">Web &amp; Tech</button>
+          <button class="filter-btn" data-filter="design">Design &amp; Video</button>
+          <button class="filter-btn" data-filter="marketing">Social &amp; Content</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card" data-category="tech">
+            <span class="step-num">WEB &amp; TECH</span>
+            <h3>Website Revamp &amp; UI</h3>
+            <p>Build responsive HTML/CSS/JS pages, fix mobile layouts, and optimize SEO for growing startups.</p>
+          </article>
+          <article class="card" data-category="design">
+            <span class="step-num">DESIGN</span>
+            <h3>Social Media &amp; Thumbnails</h3>
+            <p>Create scroll-stopping YouTube thumbnails, carousel posts, and brand kits using Figma or Canva.</p>
+          </article>
+          <article class="card" data-category="marketing">
+            <span class="step-num">MARKETING</span>
+            <h3>Content &amp; Campus Buzz</h3>
+            <p>Write crisp blogs, manage meme pages, or run campus ambassador campaigns for consumer brands.</p>
+          </article>
+          <article class="card" data-category="design">
+            <span class="step-num">VIDEO</span>
+            <h3>Short-Form Video Editing</h3>
+            <p>Edit snappy Reels and Shorts with captions, sound effects, and clean transitions.</p>
+          </article>
+          <article class="card" data-category="tech">
+            <span class="step-num">TESTING</span>
+            <h3>App &amp; Website QA</h3>
+            <p>Test new mobile apps, report UI bugs, and share real Gen-Z user feedback with product teams.</p>
+          </article>
+          <article class="card" data-category="marketing">
+            <span class="step-num">RESEARCH</span>
+            <h3>Market &amp; Competitor Research</h3>
+            <p>Compile clean spreadsheets of leads, pricing, and competitor features for founders.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <h2>How Funngro Works for Teens</h2>
+          <p>Three simple steps from downloading the app to receiving your first payout.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="step-num">01 / PROFILE</span>
+            <h3>Register &amp; Pick Skills</h3>
+            <p>Sign up on the Funngro app, complete your profile, and choose the categories you are good at.</p>
+          </article>
+          <article class="card">
+            <span class="step-num">02 / APPLY</span>
+            <h3>Complete First Project</h3>
+            <p>Apply to live company projects, submit your work on time, and prove your practical skills.</p>
+          </article>
+          <article class="card">
+            <span class="step-num">03 / EARN</span>
+            <h3>Get Paid &amp; Certified</h3>
+            <p>Receive earnings in your Funngro wallet and unlock bigger, higher-paying brand projects.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="calculator">
+      <div class="container">
+        <div class="calc-box">
+          <div class="calc-controls">
+            <h2>Estimate Your Monthly Earning</h2>
+            <p style="color: var(--ink-muted); margin-bottom: 20px;">Slide to see how much you can earn per month by dedicating a few hours each week.</p>
+            <label for="calc-range">Weekly Hours: <span id="calc-hours" style="color: var(--mint);">8</span> hrs/week</label>
+            <input type="range" id="calc-range" class="calc-range" min="2" max="25" value="8" data-rate="1000" />
+          </div>
+          <div class="calc-result">
+            <span>Estimated Monthly Payout</span>
+            <h3 id="calc-output">&#8377;8,000</h3>
+            <small style="color: var(--ink-muted);">Based on average Teenlancer project rates</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Frequently Asked Questions</h2>
+          <p>Everything teens and parents usually ask before getting started.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q">Who can join Funngro as a Teenlancer? <span>+</span></button>
+            <div class="faq-a">Anyone aged 14 to 19 in India can sign up, build a skill profile, and start applying to verified projects.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Do I need to pay any registration fee? <span>+</span></button>
+            <div class="faq-a">No. Creating an account and applying to projects on Funngro is completely free for teenagers.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How do I receive my project payments? <span>+</span></button>
+            <div class="faq-a">Once the company approves your submission, your payout is credited to your Funngro wallet and can be withdrawn safely.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="download">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h2>Ready to Earn Your First Paycheck?</h2>
+            <p>Download the Funngro app today and start building real-world experience while you are still in school or college.</p>
+          </div>
+          <a href="#download" class="btn btn-primary" data-toast="Redirecting to Funngro on Play Store / App Store...">Get the Funngro App</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; 2026 Funngro. Built for Smart Teenlancers &amp; Companies.</p>
+      <div class="footer-links">
+        <a href="index.html">For Teens</a>
+        <a href="company.html">For Companies</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">&uarr;</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="JS/script.js"></script>
+</body>
+</html>
